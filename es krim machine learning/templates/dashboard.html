@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="dashboard">
+        <div class="container">
+            <div class="profil">
+                <h3>hello Fadhra</h3>
+            </div>
+        </div>
+            <div class="report">
+                <div class="report-container">
+                    <div class="penjualan">
+                        <h5>Penjualan hari ini</h5>
+                        <div class="jumlah_penjualan">
+                            Rp {{ total_penjualan }}
+                        </div>
+                        <a href="/history">lihat riwayat penjualan</a>
+                    </div>
+                    <div class="transaksi">
+                        <h5>Jumlah Transaksi</h5>
+                        <div class="jumlah_penjualan">
+                            Rp {{ total_transaksi }}
+                        </div>
+                        <p class="riwayat_transaksi">5% lebih banyak dari bulan kemarin</p>
+                    </div>
+                   
+                </div>
+               
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>

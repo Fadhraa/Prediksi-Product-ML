@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+#dashboard{
+    width: 100%;
+    height: 100vh;
+
+    font-size: 2em;
+}
+.report{
+    width: 100%;
+    height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.report-container{
+    width: 80%;
+    height: auto;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: red;
+    gap: 50px;
+}
+.report-container h5{
+    font-size: 48px;
+    margin: 0;
+    padding: 0;
+}
+.penjualan{
+    width: 40%;
+    background-color: green;
+}
+.transaksi{
+    width: 40%;
+    background-color: beige;
+}
+
